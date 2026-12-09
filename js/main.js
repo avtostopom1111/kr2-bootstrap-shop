@@ -21,7 +21,6 @@ if (orderForm) {
   if (id && [...orderForm.elements.product.options].some((o) => o.value === id))
     orderForm.elements.product.value = id;
 }
-// Bootstrap управляет navbar, modal и accordion.
 const modal = document.querySelector("#orderModal");
 modal?.addEventListener("show.bs.modal", (event) => {
   const form = modal.querySelector("form");
